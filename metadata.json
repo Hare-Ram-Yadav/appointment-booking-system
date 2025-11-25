@@ -1,0 +1,8 @@
+{
+  "name": "MediConnect AI",
+  "description": "A comprehensive telemedicine platform featuring AI-powered triage, instant doctor booking, UPI payment integration, and secure video consultations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
